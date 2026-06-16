@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER_NEXUS // Iteration 06</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scanline"></div>
+    
+    <nav class="side-nav">
+        <div class="nav-logo">C_NEXUS<span class="blink">_</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">01 // INIT</a></li>
+            <li><a href="#specs">02 // SPECS</a></li>
+            <li><a href="#modules">03 // MODULES</a></li>
+            <li><a href="#uplink">04 // UPLINK</a></li>
+        </ul>
+        <div class="nav-status">SYS_ONLINE</div>
+    </nav>
+
+    <main class="content-wrapper">
+        <section id="hero" class="panel">
+            <div class="glitch-container">
+                <h1 class="glitch" data-text="AUGMENTED">AUGMENTED</h1>
+                <h1 class="glitch offset" data-text="REALITY">REALITY</h1>
+            </div>
+            <p class="subtitle" id="typewriter"></p>
+            <div class="action-grid">
+                <button class="cyber-btn primary">ENGAGE PROTOCOL</button>
+                <button class="cyber-btn secondary">VIEW LOGS</button>
+            </div>
+        </section>
+
+        <section id="specs" class="panel">
+            <div class="section-header">
+                <h2>HARDWARE SPECS</h2>
+                <div class="line"></div>
+            </div>
+            <div class="grid-container">
+                <div class="spec-card reveal">
+                    <div class="card-icon">[ OP_TICS ]</div>
+                    <h3>Ocular Mk. IV</h3>
+                    <p>Enhanced infrared tracking and predictive trajectory rendering.</p>
+                </div>
+                <div class="spec-card reveal">
+                    <div class="card-icon">[ NEU_RAL ]</div>
+                    <h3>Synapse Overdrive</h3>
+                    <p>Direct brain-to-machine interfacing with sub-millisecond latency.</p>
+                </div>
+                <div class="spec-card reveal">
+                    <div class="card-icon">[ KIN_ETIC ]</div>
+                    <h3>Carbon-Weave Chassis</h3>
+                    <p>Ultra-lightweight structural reinforcement capable of absorbing high-impact trauma.</p>
+                </div>
+                <div class="spec-card reveal">
+                    <div class="card-icon">[ POW_ER ]</div>
+                    <h3>Micro-Fusion Core</h3>
+                    <p>Self-sustaining bio-reactor localized in the central thoracic cavity.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="modules" class="panel">
+            <div class="section-header">
+                <h2>ACTIVE MODULES</h2>
+                <div class="line"></div>
+            </div>
+            <ul class="module-list">
+                <li class="reveal">
+                    <span class="mod-id">MOD_001</span>
+                    <span class="mod-name">Stealth Camouflage</span>
+                    <span class="mod-status active">ONLINE</span>
+                </li>
+                <li class="reveal">
+                    <span class="mod-id">MOD_002</span>
+                    <span class="mod-name">Thermal Dispersal</span>
+                    <span class="mod-status active">ONLINE</span>
+                </li>
+                <li class="reveal">
+                    <span class="mod-id">MOD_003</span>
+                    <span class="mod-name">Cognitive Firewall</span>
+                    <span class="mod-status warning">STANDBY</span>
+                </li>
+                <li class="reveal">
+                    <span class="mod-id">MOD_004</span>
+                    <span class="mod-name">Targeting Matrix</span>
+                    <span class="mod-status error">OFFLINE</span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="uplink" class="panel">
+            <div class="section-header">
+                <h2>SECURE UPLINK</h2>
+                <div class="line"></div>
+            </div>
+            <form class="cyber-form reveal" id="uplinkForm">
+                <div class="input-group">
+                    <label for="uid">OPERATIVE ID</label>
+                    <input type="text" id="uid" placeholder="Enter alphanumeric code..." required>
+                </div>
+                <div class="input-group">
+                    <label for="transmission">TRANSMISSION DATA</label>
+                    <textarea id="transmission" rows="5" placeholder="Encrypt your message..." required></textarea>
+                </div>
+                <button type="submit" class="cyber-btn primary full-width">TRANSMIT TO NEXUS</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
